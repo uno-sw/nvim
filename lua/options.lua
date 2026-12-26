@@ -13,7 +13,7 @@ vim.diagnostic.config({
 
 -- Change these two values to switch which themes are used for each appearance.
 local themes = {
-  light = "kanagawa-lotus",
+  light = "catppuccin-latte",
   dark = "catppuccin-frappe",
 }
 
